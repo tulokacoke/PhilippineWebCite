@@ -1,0 +1,256 @@
+* {
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+header {
+  padding: 20px;
+  color: white;
+  text-align: center;
+  background: linear-gradient(120deg, #073b4c, #086788);
+  border-bottom: 4px solid #f4c95d;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+.bg-image {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.25;
+}
+
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #073b4c;
+  box-shadow: 0 3px 12px #0002;
+}
+
+.topnav li a {
+  display: block;
+  padding: 11px 28px;
+  color: #e5f1f4;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: .3s ease;
+}
+
+.topnav a.active{
+  color: #073b4c;
+  background: #d9edf3;
+  box-shadow: 0 4px 10px #f4c95d55;
+  transform: translateY(-3px);
+}
+
+.topnav li a:hover:not(.active) {
+  color: #073b4c;
+  background: #f4c95d;
+  box-shadow: 0 4px 10px #f4c95d55;
+  transform: translateY(-3px);
+}
+
+.sidebar {
+  position: sticky;
+  top: 50px;
+  float: left;
+  width: 200px;
+  height: calc(100vh - 50px);
+  overflow: auto;
+  margin: 0;
+  padding: 12px;
+  background: #f7fbfc;
+  box-shadow: 3px 4px 14px #0002;
+}
+
+.sidebar h1 { 
+  margin: 12px 0; 
+  color: #073b4c; }
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  color: #20313a;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: .3s ease;
+}
+
+.sidebar a.active{
+  color:#f7fbfc;
+  background-color: #073b4c;
+  box-shadow: 0 4px 10px #f4c95d55;
+  transform: translateX(5px);
+}
+.sidebar a:hover:not(.active) {
+  color: #073b4c;
+  background: #f4c95d;
+  box-shadow: 0 4px 10px #f4c95d55;
+  transform: translateX(5px);
+}
+
+
+.aboutContent1,
+.aboutContent {
+  padding: 20px;
+}
+
+.aboutContent { 
+  margin-left: 200px; 
+}
+
+.aboutBox {
+  width: 100%;
+  margin: 0;
+  padding: 28px 34px;
+  color: #20313a;
+  line-height: 1.7;
+  background: #ffffffed;
+  border-radius: 14px;
+  box-shadow: 0 7px 20px #0002;
+}
+
+.newsimage,
+.aboutimage,
+.contactImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 16px;
+  border-radius: 10px;
+}
+
+.newsimage { 
+  max-width: 600px; 
+}
+
+.aboutimage { 
+  max-width: 400px; 
+}
+
+.contactRow,
+.historyRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.contactCard {
+  width: 280px;
+  padding: 18px;
+  text-align: center;
+  background: #ffffffed;
+  border-radius: 12px;
+  box-shadow: 0 5px 16px #0002;
+}
+
+.aboutcontents p { 
+  margin: 0 0 12px; 
+}
+
+.historyImage {
+  width: 100%;
+  max-width: 400px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 5px 14px #0002;
+}
+
+.footer {
+  padding: 30px 20px 10px;
+  color: white;
+  text-align: center;
+  background: #073b4c;
+  border-top: 4px solid #f4c95d;
+}
+
+.footer h2 {
+  margin: 0 0 25px;
+  color: #f4c95d;
+}
+
+
+.contactImage {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 16px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.contactCard h3 {
+  color: #073b4c;
+}
+
+.contactCard p {
+  margin: 6px 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  color: #073b4c;
+
+}
+
+.contactCard a {
+  color: #086788;
+  text-decoration: none;
+}
+
+.contactCard a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  margin: 25px -20px -10px;
+  padding: 15px;
+  font-size: 13px;
+  background: #052e3a;
+}
+
+
+@media (max-width: 800px) {
+  .topnav li a { padding: 10px 14px; }
+  .sidebar {
+    position: relative;
+    top: auto;
+    float: none;
+    display: flex;
+    flex-wrap: wrap;
+    width: auto;
+    height: auto;
+  }
+  .sidebar h1 { width: 100%; }
+  .aboutContent { margin-left: 0; }
+  .aboutContent1, .aboutContent { padding: 14px; }
+  .aboutBox { padding: 22px; }
+}
+
+@media (max-width: 480px) {
+  .topnav li a { padding: 9px 10px; font-size: 14px; }
+  .aboutContent1, .aboutContent { padding: 10px; }
+  .aboutBox { padding: 18px; }
+  .contactCard { width: 100%; }
+}
